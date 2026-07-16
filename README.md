@@ -58,7 +58,6 @@
 | 🛒 **Quantium Retail Analytics** | Customer segmentation & purchasing behavior analysis on retail chip sales data, with automated PDF reporting | Python, Pandas, Matplotlib |
 | 📷 **VisionTrack** | Webcam-based real-time object tracker running entirely in-browser | TensorFlow.js, JavaScript |
 
-> 📌 *Pin these on your profile: Settings → click the repo → "Pin"*
 
 ---
 
