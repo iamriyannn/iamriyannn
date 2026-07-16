@@ -4,7 +4,7 @@
 <h3 align="center">CS Undergrad | Data Science & AI/ML | Building things that (mostly) work</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=BTech+CSE+Student;Machine+Learning+%2B+Computer+Vision;MERN+Stack+Developer;Always+shipping+something+new" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=BTech+CSE+Student;Machine+Learning+%2B+Computer+Vision;Data+Analysis;Always+shipping+something+new" alt="Typing SVG" />
 </p>
 
 ---
@@ -14,7 +14,6 @@
 - 🎓 BTech Computer Science Engineering student
 - 🚀 Currently building an **AI-powered multimodal emotion detection system** (CNN + BiLSTM) as my final year project
 - 💼 Completed a **Data Analytics Virtual Internship** with Quantium — retail customer segmentation & insights
-- 🌱 Currently sharpening skills in the **MERN stack** through summer training
 - ⚡ Fun fact: I'm powered by chai and stubborn debugging sessions
 
 ---
@@ -34,11 +33,9 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**Web / Full-Stack**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+**Database**
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
 **Tools**
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
@@ -64,16 +61,13 @@
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iamriyannn&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamriyannn&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iamriyannn&... />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamriyannn&.../>
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamriyannn&theme=tokyonight&hide_border=true" />
 </p>
-
----
-
 ### 📫 Connect With Me
 
 <p align="center">
